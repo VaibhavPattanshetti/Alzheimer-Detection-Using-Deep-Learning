@@ -1,99 +1,75 @@
-# 🧠 Alzheimer’s Disease Detection from MRI using Deep Learning
+<div align="center">
 
-A deep learning–based medical imaging system to classify **Alzheimer’s Disease vs Normal brain MRI scans** using **ResNet50V2 transfer learning** with high recall and AUC.
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+YOUR_NAME+%F0%9F%91%8B;AI%2FML+Engineer+%7C+Deep+Learning+Builder;Turning+Data+into+Intelligent+Systems" alt="Typing Header" />
 
----
+<br/>
 
-## 📌 Project Overview
+<img src="https://komarev.com/ghpvc/?username=your-github-username&label=Profile+Views&color=7aa2f7&style=flat" alt="Profile view counter" />
 
-This project builds an end-to-end deep learning pipeline to automatically detect Alzheimer’s Disease from MRI images.  
-The goal is to assist early diagnosis by developing a reliable, high-performance classification model.
-
----
-
-## 🧠 Problem Statement
-
-Early diagnosis of Alzheimer’s Disease is critical but challenging.  
-Manual MRI interpretation is time-consuming and depends heavily on expert availability.
-
-This project applies **deep learning and transfer learning** to automate MRI classification and support clinical decision-making.
+</div>
 
 ---
 
-## 🗂 Dataset
+## About Me
+I am an **AI/ML-focused developer** passionate about building practical, high-impact intelligent systems.
+I enjoy working on **deep learning, computer vision, and data-driven products** that solve real-world problems.
 
-**Source:** Kaggle – MRI Brain Scans (Neurological Disorders Dataset)
-
-**Classes used:**
-- Alzheimer’s Disease  
-- Normal  
-
-**Preprocessing steps:**
-- Invalid/corrupted image removal  
-- Channel consistency checks  
-- Image resizing to 224×224  
-- Data augmentation  
+- 🔭 Currently building: **production-ready ML workflows**
+- 🌱 Learning: **MLOps, LLM applications, and model optimization**
+- 🎯 Goal: Deliver **reliable, scalable, and explainable AI**
 
 ---
 
-## ⚙️ Methodology
-
-- Exploratory Data Analysis (EDA) on MRI datasets  
-- Data cleaning and preprocessing  
-- Transfer Learning using **ResNet50V2 (ImageNet weights)**  
-- Two-phase training strategy:
-  - Phase 1: Feature extraction (base layers frozen)  
-  - Phase 2: Fine-tuning deeper layers  
-- Class imbalance handling using class weights  
-- Evaluation using Accuracy, AUC, Recall, Confusion Matrix, ROC Curve  
-
----
-
-## 🏗 Model Architecture
-
-- ResNet50V2 (pretrained)  
-- Global Average Pooling  
-- Batch Normalization  
-- Dense + Dropout layers  
-- Sigmoid output for binary classification  
+## Tech Stack
+<p>
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=F7DF1E" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/scikit--learn-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/OpenCV-111827?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=150458" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-111827?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+</p>
 
 ---
 
-## 📊 Results
+## GitHub Stats
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=your-github-username&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub streak" />
+</div>
 
-| Metric | Value |
-|-------|--------|
-Validation Accuracy | **94.58%**  
-Validation AUC | **0.9914**  
-Validation Recall | **0.9182**
-
-High recall was prioritized to minimize **false negatives**, which is critical in medical diagnosis.
-
----
-
-## 📈 Visual Results
-
-- Training vs Validation Accuracy & Loss  
-- Confusion Matrix  
-- ROC Curve  
-
-(Available inside the `/results` folder)
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Top languages" />
+</div>
 
 ---
 
-## 🚀 Key Learnings
-
-- Medical image preprocessing techniques  
-- Transfer learning and fine-tuning strategies  
-- Evaluation-driven ML model development  
-- Handling class imbalance in healthcare datasets  
-- Building end-to-end deep learning pipelines  
+## Featured Projects
+<div align="center">
+  <a href="https://github.com/your-github-username/Alzheimer-Detection-Using-Deep-Learning">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=your-github-username&repo=Alzheimer-Detection-Using-Deep-Learning&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Alzheimer Detection Project Card" />
+  </a>
+  <a href="https://github.com/your-github-username/project-2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=your-github-username&repo=project-2&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Project 2 Card" />
+  </a>
+</div>
 
 ---
 
-## ▶ How to Run
+## Contribution Graph Snake
+<div align="center">
+  <img src="https://raw.githubusercontent.com/your-github-username/your-github-username/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+</div>
 
-Install dependencies:
+---
 
-```bash
-pip install -r requirements.txt
+## Contact
+- 📫 Email: **your.email@example.com**
+- 💼 LinkedIn: **[linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)**
+- 🌐 Portfolio: **[your-portfolio.com](https://your-portfolio.com)**
+
+---
+
+> _Minimal. Modern. AI/ML-focused. Dark-mode ready._
